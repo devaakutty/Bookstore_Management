@@ -1,0 +1,106 @@
+/* Cart.css */
+
+.cart-heading {
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 20px;
+  color: #333;
+}
+
+.cart-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Empty cart text */
+.cart-container p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #777;
+}
+
+/* Product Row */
+.cart-product {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.cart-product:hover {
+  transform: translateY(-3px);
+}
+
+/* Product Image */
+.cart-product .img img {
+  width: 120px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+/* Product Details */
+.car-product-details h3 {
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.car-product-details p {
+  font-size: 1rem;
+  color: #4a5fd1;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Remove Button */
+.remove-btn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+.remove-btn:hover {
+  background: #e04345;
+}
+
+/* Total Amount */
+.cart-amount {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.4rem;
+  color: #333;
+}
+
+/* Buy Button */
+.buy-btn {
+  display: block;
+  width: 150px;
+  margin: 20px auto;
+  background: #4a5fd1;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.buy-btn:hover {
+  background: #3c4db1;
+}

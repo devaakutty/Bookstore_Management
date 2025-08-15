@@ -1,0 +1,80 @@
+/* Home.css */
+
+/* Search bar container */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.search-bar {
+  width: 300px;
+  padding: 10px 15px;
+  border: 2px solid #4a5fd1;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search-bar:focus {
+  border-color: #ffdd57;
+  box-shadow: 0 0 5px rgba(255, 221, 87, 0.8);
+}
+
+/* Product grid layout */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Pagination controls */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px 0;
+  gap: 15px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  background: #4a5fd1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #3b4fb8;
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 1rem;
+}
+
+/* Dark mode adjustments */
+body.dark-mode .search-bar {
+  background: #2a2a2a;
+  color: #e0e0e0;
+  border-color: #555;
+}
+
+body.dark-mode .pagination button {
+  background: #ffdd57;
+  color: #333;
+}
+
+body.dark-mode .pagination button:hover:not(:disabled) {
+  background: #ffc107;
+}

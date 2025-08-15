@@ -1,0 +1,42 @@
+/* AdminDashboard.css */
+
+.admin-dashboard {
+  min-height: 100vh; /* Ensure it covers the whole page */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4ff, #e6ecff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+/* Heading */
+.admin-dashboard h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Logout Button */
+.admin-dashboard button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #4a5fd1;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.admin-dashboard button:hover {
+  background: #3c4db1;
+  transform: translateY(-2px);
+}
+
+.admin-dashboard button:active {
+  transform: translateY(0);
+}

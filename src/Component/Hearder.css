@@ -1,0 +1,148 @@
+/* Theme colors */
+:root {
+  --bg: #fdf6f0;
+  --text: #3a2d2d;
+  --muted: #6b5151;
+  --surface: rgba(255, 245, 235, 0.7);
+  --surface-strong: rgba(255, 245, 235, 0.9);
+  --border: #e0cfc3;
+  --accent: #d2681e;
+  --accent-600: #b65619;
+  --on-accent: #ffffff;
+  --ring: rgba(210, 104, 30, 0.35);
+  --shadow: 0 10px 30px rgba(80, 40, 20, 0.1);
+}
+
+/* Dark mode override */
+body.dark-mode {
+  --bg: #1e1c1a;
+  --text: #f9f2ed;
+  --muted: #bbaaa0;
+  --surface: rgba(40, 30, 20, 0.6);
+  --surface-strong: rgba(40, 30, 20, 0.8);
+  --border: #604832;
+  --accent: #ff9c60;
+  --accent-600: #d8814f;
+  --on-accent: #1e1c1a;
+  --ring: rgba(255, 156, 96, 0.4);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Base styles */
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navbar container */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--surface);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--accent);
+  letter-spacing: 1px;
+}
+
+/* Navigation links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: flex;
+  align-items: center;
+}
+
+/* Link and button styles */
+.nav-links a,
+.nav-links button {
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  font-weight: 600;
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+  background-color: var(--surface-strong);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Cart count badge */
+.cart-count {
+  display: inline-block;
+  min-width: 1.2rem;
+  height: 1.2rem;
+  padding: 0.2rem;
+  margin-right: 0.3rem;
+  background-color: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 1.2rem;
+  box-shadow: 0 0 6px var(--ring);
+}
+
+/* Toggle button */
+.nav-links button {
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text);
+}
+
+.nav-links button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.6rem;
+    width: 100%;
+  }
+
+  .nav-links a,
+  .nav-links button {
+    width: 100%;
+    text-align: left;
+  }
+}

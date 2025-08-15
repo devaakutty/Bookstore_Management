@@ -1,0 +1,57 @@
+/* product.css */
+
+/* Product list container */
+.product-list-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Search bar styling */
+.search-bar {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-bar:focus {
+  border-color: #4a5fd1;
+  box-shadow: 0 0 5px rgba(74, 95, 209, 0.4);
+}
+
+/* Product grid layout */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+/* No products message */
+.products-grid p {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Dark mode styles */
+body.dark-mode .search-bar {
+  background: #333;
+  border-color: #555;
+  color: #ddd;
+}
+
+body.dark-mode .search-bar:focus {
+  border-color: #ffdd57;
+  box-shadow: 0 0 5px rgba(255, 221, 87, 0.4);
+}
+
+body.dark-mode .products-grid p {
+  color: #bbb;
+}

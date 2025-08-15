@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth font rendering */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Anchor tags default */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Lists default */
+ul, ol {
+  list-style: none;
+}
+
+/* Images default */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Buttons default */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Inputs default */
+input, textarea, select, button {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.p-1 { padding: 0.5rem; }
+.p-2 { padding: 1rem; }
+
+/* Dark mode ready */
+body.dark-mode {
+  background-color: #121212;
+  color: #ddd;
+}
